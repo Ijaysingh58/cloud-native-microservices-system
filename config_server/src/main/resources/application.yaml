@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: config-server
+#  profiles:
+#    active: native
+
+  # to fetch data in External Repo
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/bahyoune/config_repo.git
+          default-label: main
+          clone-one-start: true
+
+
+# to fetch data in local via Docker
+#  cloud:
+#    config:
+#      server:
+#        native:
+#          search-locations: file:/config-repo
+
+  # to fetch data in local via IDE
+#  cloud:
+#    config:
+#      server:
+#        native:
+#          search-locations: file:///${user.home}/Project_stock_management/Microservice/configRepo
+
+
+#logging:
+#  level:
+#    org.springframework.cloud.config.server: DEBUG
+#    org.eclipse.jgit: DEBUG
+
+server:
+  port: 8888
+
