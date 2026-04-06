@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/api_gateway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cloud_native_microservices_system" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/config_repo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/config_server" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/eureka_server" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/order_service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/payment_service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/user_service" vcs="Git" />
+  </component>
+</project>
